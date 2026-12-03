@@ -9,7 +9,7 @@ Proyecto Final del curso **Machine Learning (2026-2)** — **Universidad Peruana
 * **Aplicación Web Interactiva (Streamlit):** [Página: Gaswell Analytics](https://gaswellanalyticssegmentaciondepozosdegas-ndpoeghebwqcx8gubzmug.streamlit.app/)
 
 * **Notebook de Análisis y Modelado (Kaggle):** [Gaswell Analytics - Segmentacion de Pozos de Gas Natural](https://www.kaggle.com/code/janderhuamanisalazar/gaswell-analytics-segmentacion-de-pozos-de-gas-n)
-* **Dataset Original (Kaggle):** [Oil and Gas Annual Production: Beginning 2001](https://www.kaggle.com/datasets)
+* **Dataset Original (Kaggle):** [Oil and Gas Annual Production: Beginning 2001](https://www.kaggle.com/datasets/aravindpcoder/oil-and-gas-annual-production-beginning-2001)
 
 ---
 
